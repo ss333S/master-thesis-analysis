@@ -4,29 +4,30 @@
 - 出典: GEO `GSE243013` / 論文 Cell 188:3081–3096 (2025)（術前抗PD-1および化学療法を受けたNSCLC患者234人のデータ）
 
 ## 1. データの内容
-- | 項目 | 値 |
-- | --- | --- | --- |
-- | 細胞数 | 1,254,749 |
-- | 遺伝子数 | 31,831|
-- | 検体数 | 243 |
-- | 主要細胞型 | T/NK 766,574 / B 297,076 / Myeloid 191,099 |
-- | サブタイプ | 51 |
-- | 病理学的奏効 | pCR 85 / MPR 45 / non-MPR 112 / unknown 1 |
-- | がん種 | LUSC 180 / LUAD 63 |
-- | NMF（TIME） | 222 検体に group 1–5 を付与 |
+| 項目 | 値 |
+| --- | --- | --- |
+| 細胞数 | 1,254,749 |
+| 遺伝子数 | 31,831|
+| 検体数 | 243 |
+| 主要細胞型 | T/NK 766,574 / B 297,076 / Myeloid 191,099 |
+| サブタイプ | 51 |
+| 病理学的奏効 | pCR 85 / MPR 45 / non-MPR 112 / unknown 1 |
+| がん種 | LUSC 180 / LUAD 63 |
+| NMF（TIME） | 222 検体に group 1–5 を付与 |
 
 ## 2. 取得したファイル
 
-- | ファイル | サイズ | md5 |
-- | `GSE243013_NSCLC_immune_scRNA_counts.mtx.gz` | 6.63 GiB | `91f9f7a667390e0c2fa484851d65bbb5` |
-- | `GSE243013_NSCLC_immune_scRNA_metadata.csv.gz` | 38.8 MiB | `680d04923457c6037448cb87a257acdf` |
-- | `GSE243013_barcodes.csv.gz` | 6.4 MiB | `7deda6f192baefcf82dae74991af5ea7` |
-- | `GSE243013_genes.csv.gz` | 112 KiB | `6bb2e523cac0b7dc75d81f4820d4eba7` |
-- | `GSE243013_T_with_TCR_annotation.csv.gz` | 15.2 MiB | `4e4fbf268a8059f2cc7048d27dfe1bea` |
-- | `GSE243013_UMAP_info.tar.gz` | 20.6 MiB | `5598199363a9ef501c271347a24782ad` |
-- | `GSE243013_NMF_all_group_5.csv.gz` | 1.1 KiB | `f58d20b519681cf655783078998df89a` |
+| ファイル | サイズ | md5 |
+| --- | --- | --- |
+| `GSE243013_NSCLC_immune_scRNA_counts.mtx.gz` | 6.63 GiB | `91f9f7a667390e0c2fa484851d65bbb5` |
+| `GSE243013_NSCLC_immune_scRNA_metadata.csv.gz` | 38.8 MiB | `680d04923457c6037448cb87a257acdf` |
+| `GSE243013_barcodes.csv.gz` | 6.4 MiB | `7deda6f192baefcf82dae74991af5ea7` |
+| `GSE243013_genes.csv.gz` | 112 KiB | `6bb2e523cac0b7dc75d81f4820d4eba7` |
+| `GSE243013_T_with_TCR_annotation.csv.gz` | 15.2 MiB | `4e4fbf268a8059f2cc7048d27dfe1bea` |
+| `GSE243013_UMAP_info.tar.gz` | 20.6 MiB | `5598199363a9ef501c271347a24782ad` |
+| `GSE243013_NMF_all_group_5.csv.gz` | 1.1 KiB | `f58d20b519681cf655783078998df89a` |
 
-- URL: `https://ftp.ncbi.nlm.nih.gov/geo/series/GSE243nnn/GSE243013/suppl/`
+URL: `https://ftp.ncbi.nlm.nih.gov/geo/series/GSE243nnn/GSE243013/suppl/`
 
 ## 3. h5ad（`GSE243013.h5ad`）
 
@@ -79,6 +80,7 @@ python scripts/06_volcanoplot.py
 - `scripts/*.py` のうち、実行環境によって参照先が変わるパスは以下
 
 - | ファイル | 環境依存の箇所 |
+- | --- | --- | --- |
 - | `00_build_h5ad.py` | line27 : Path.home() 以下 |
 - | `01_make_geneformer_input.py` | line119 : Path.home() 以下 |
 - | `02_tokenize.py`, `03_embed.py`, `04_finetune.py` | line22, line16, line23 : Path.home() 以下 |
