@@ -15,7 +15,7 @@
 | がん種 | LUSC 180 / LUAD 63 |
 | NMF（TIME） | 222 検体に group 1–5 を付与 |
 
-## 2. 取得したファイル（`raw/`）
+## 2. 取得したファイル
 
 | ファイル | サイズ | md5 |
 | `GSE243013_NSCLC_immune_scRNA_counts.mtx.gz` | 6.63 GiB | `91f9f7a667390e0c2fa484851d65bbb5` |
@@ -26,7 +26,7 @@
 | `GSE243013_UMAP_info.tar.gz` | 20.6 MiB | `5598199363a9ef501c271347a24782ad` |
 | `GSE243013_NMF_all_group_5.csv.gz` | 1.1 KiB | `f58d20b519681cf655783078998df89a` |
 
-ベース URL: `https://ftp.ncbi.nlm.nih.gov/geo/series/GSE243nnn/GSE243013/suppl/`
+URL: `https://ftp.ncbi.nlm.nih.gov/geo/series/GSE243nnn/GSE243013/suppl/`
 
 ## 3. h5ad（`GSE243013.h5ad`）
 
