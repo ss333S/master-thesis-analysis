@@ -81,7 +81,7 @@ python scripts/06_volcanoplot.py
 - `scripts/*.py` のうち、実行環境によって参照先が変わるパスは以下
 
 | ファイル | 環境依存の箇所 |
-| --- | --- | --- |
+| --- | --- |
 | `00_build_h5ad.py` | line27 : Path.home() 以下 |
 | `01_make_geneformer_input.py` | line119 : Path.home() 以下 |
 | `02_tokenize.py`, `03_embed.py`, `04_finetune.py` | line22, line16, line23 : Path.home() 以下 |
