@@ -1,0 +1,40 @@
+{
+  "accession": "GSE243013",
+  "paper": "Cell 188:3081-3096 (2025), neoadjuvant anti-PD-1 NSCLC scRNA/TCR",
+  "n_cells": 1254749,
+  "n_genes": 31831,
+  "nnz": 2010550708,
+  "n_samples": 243,
+  "h5ad": "GSE243013.h5ad",
+  "h5ad_size_gib": 8.73,
+  "X": "raw integer counts (CSR)",
+  "obs_keys": [
+    "sampleID",
+    "cellID",
+    "n_genes",
+    "n_genes_by_counts",
+    "total_counts",
+    "total_counts_mt",
+    "pct_counts_mt",
+    "major_cell_type",
+    "sub_cell_type",
+    "total_counts_rb",
+    "pct_counts_rb",
+    "gender",
+    "age",
+    "smoking_history",
+    "cancer_type",
+    "pre_treatment_staging",
+    "anti-PD1_therapy",
+    "chemotherapy",
+    "targeted_therapy",
+    "cycles",
+    "pathological_response",
+    "pathological_response_rate",
+    "radiological_response"
+  ],
+  "var_keys": [
+    "ensembl_id"
+  ],
+  "built_utc": "2026-09-14T15:37:06.603020+00:00"
+}
