@@ -6,7 +6,7 @@
 ## 1. データの内容
 
 | 項目 | 値 |
-| --- | --- | --- |
+| --- | --- | 
 | 細胞数 | 1,254,749 |
 | 遺伝子数 | 31,831|
 | 検体数 | 243 |
@@ -80,14 +80,14 @@ python scripts/06_volcanoplot.py
 
 - `scripts/*.py` のうち、実行環境によって参照先が変わるパスは以下
 
-- | ファイル | 環境依存の箇所 |
-- | --- | --- | --- |
-- | `00_build_h5ad.py` | line27 : Path.home() 以下 |
-- | `01_make_geneformer_input.py` | line119 : Path.home() 以下 |
-- | `02_tokenize.py`, `03_embed.py`, `04_finetune.py` | line22, line16, line23 : Path.home() 以下 |
-- | `04_finetune.py`, `05_isp_delete_all_genes.py` | line27, line17 : `GF_TOKENIZED` で入力パスを上書き可能 |
-- | `05_isp_delete_all_genes.py` | line37 : `TRAINED_MODEL_PATH.txt` に保存された学習済みモデルのパス |
-- | `06_volcanoplot.py` | line14 : 入力 CSV と出力フォルダのパス |
+| ファイル | 環境依存の箇所 |
+| --- | --- | --- |
+| `00_build_h5ad.py` | line27 : Path.home() 以下 |
+| `01_make_geneformer_input.py` | line119 : Path.home() 以下 |
+| `02_tokenize.py`, `03_embed.py`, `04_finetune.py` | line22, line16, line23 : Path.home() 以下 |
+| `04_finetune.py`, `05_isp_delete_all_genes.py` | line27, line17 : `GF_TOKENIZED` で入力パスを上書き可能 |
+| `05_isp_delete_all_genes.py` | line37 : `TRAINED_MODEL_PATH.txt` に保存された学習済みモデルのパス |
+| `06_volcanoplot.py` | line14 : 入力 CSV と出力フォルダのパス |
 
 
 
