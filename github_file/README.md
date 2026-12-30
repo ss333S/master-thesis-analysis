@@ -62,8 +62,8 @@ python scripts/06_volcanoplot.py
 
 ## 6. 引用
 
-> Neoadjuvant anti-PD-1 therapy reshapes the tumour immune microenvironment in NSCLC.
-> Cell 188, 3081–3096 (2025). Data: GEO GSE243013.
+> Liu, Zedao, et al. "A single-cell atlas reveals immune heterogeneity in anti-PD-1-treated non-small cell lung cancer."
+> Cell 188.11 (2025): 3081-3096.
 
 ## 7. Geneformer実行環境
 
